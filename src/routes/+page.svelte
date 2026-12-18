@@ -24,9 +24,7 @@
 						library over time.
 					</p>
 					<div class="mt-8">
-						<LandingButton href="https://manga.paulyoung.fun/library"
-							>Browse the Library</LandingButton
-						>
+						<LandingButton href="https://manga.paulyoung.fun/">Browse the Library</LandingButton>
 					</div>
 				</div>
 				<div
