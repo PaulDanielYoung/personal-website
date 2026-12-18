@@ -1,8 +1,1 @@
-<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Rounded background -->
-  <rect width="64" height="64" fill="#fafaf9" rx="12" ry="12"/>
-  <!-- Gray circle (left) -->
-  <circle cx="24" cy="32" r="20" fill="#374151"/>
-  <!-- Blue circle (right) -->
-  <circle cx="40" cy="32" r="20" fill="#2563eb"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M2.5 16Q6.75 6 11 16T19.5 16T28 16" fill="none" stroke="#06b6d4" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>

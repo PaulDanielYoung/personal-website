@@ -1,38 +1,28 @@
-# sv
+# paulyoung.fun
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+My personal website: a static SvelteKit site deployed to Cloudflare at [paulyoung.fun](https://paulyoung.fun).
 
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
-
-```bash
-# create a new project in the current directory
-npx sv create
-
-# create a new project in my-app
-npx sv create my-app
-```
+The homepage introduces [manga.paulyoung.fun](https://manga.paulyoung.fun) with a playable page nine sample copied from [glowing-octo-adventure](https://github.com/PaulDanielYoung/glowing-octo-adventure). The sample's artwork, clips and data in `src/lib/manga/` are the promotional sample approved in glowing-octo-adventure#1271. Keep them byte-identical and add nothing beyond that scope. If that permission is withdrawn, remove them here as well.
 
 ## Developing
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
 ```bash
+npm install
 npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
 ```
 
-## Building
-
-To create a production version of your app:
+## Checking
 
 ```bash
-npm run build
+npm test
+npm run check
+npm run lint
 ```
 
-You can preview the production build with `npm run preview`.
+## Deploying
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+```bash
+npm run deploy
+```
+
+This builds the site into `build/` and deploys it with `cf deploy`.
