@@ -7,3 +7,6 @@ bun.lockb
 
 # Miscellaneous
 /static/
+
+# Approved demo data, kept byte-identical
+/src/lib/manga/manga-hero-data.json

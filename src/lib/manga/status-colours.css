@@ -1,0 +1,34 @@
+.new {
+	--status-page: rgb(240 150 0);
+	--status-tint: 0.44;
+	--status-text: #9a5b00;
+}
+
+.status-1 {
+	--status-page: rgb(232 0 120);
+	--status-tint: 0.38;
+	--status-text: #a8005a;
+}
+
+.status-2 {
+	--status-page: rgb(132 70 212);
+	--status-tint: 0.32;
+	--status-text: #6a36b0;
+}
+
+.status-3 {
+	--status-page: rgb(20 140 210);
+	--status-tint: 0.26;
+	--status-text: #146a9e;
+}
+
+.status-4 {
+	--status-page: rgb(0 175 165);
+	--status-tint: 0.22;
+	--status-text: #0a6e68;
+}
+
+.new,
+.seen {
+	--status-line: var(--status-text);
+}
