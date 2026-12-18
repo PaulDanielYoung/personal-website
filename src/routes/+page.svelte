@@ -29,8 +29,7 @@
 					</h1>
 					<p class="mt-6 text-lg/8 text-neutral-600">
 						I built an app that lets me tap words to see their meanings, hear their pronunciation,
-						and track my learning progress. I'm sharing it for free and hope to add more to the
-						library over time.
+						and track my learning progress.
 					</p>
 					<div class="mt-8">
 						<LandingButton href="https://manga.paulyoung.fun/">Browse the Library</LandingButton>
