@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { MediaQuery } from 'svelte/reactivity';
 	import { innerWidth } from 'svelte/reactivity/window';
-	import { bubbleButtonSize, bubbleButtonTier } from './page-pack.ts';
+	import { bubbleButtonSize, bubbleButtonTier } from './bubble-button.ts';
 	import FamiliarityRings from './FamiliarityRings.svelte';
 	import { HeroDemoSession, wordSpotAttributes, type HighlightMark } from './hero-demo.svelte.ts';
 	import MangaHeroCard from './MangaHeroCard.svelte';

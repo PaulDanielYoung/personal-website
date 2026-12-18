@@ -1,8 +1,3 @@
-export interface Point {
-	x: number;
-	y: number;
-}
-
 export type BubbleButtonTier = 'small' | 'medium' | 'large';
 
 interface BubbleButtonSize {

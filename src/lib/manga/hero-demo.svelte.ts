@@ -1,4 +1,3 @@
-import type { Point } from './page-pack.ts';
 import { encountered, type Status } from './vocabulary.ts';
 import { statusClass } from './manga-hero-levels.ts';
 import {
@@ -28,6 +27,7 @@ export type DemoAudio = Pick<
 	| 'pause'
 >;
 
+type Point = { x: number; y: number };
 type Group = Range & { key: string; bubbleId: string; status: Status };
 type DragRange = Range & { bubble: string };
 type Gesture = {
